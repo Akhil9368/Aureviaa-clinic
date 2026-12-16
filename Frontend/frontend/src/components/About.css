@@ -1,0 +1,485 @@
+
+/* =========================================
+   AUREVIAA CLINIC - ABOUT SECTION
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.about-wrapper {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* =========================================
+   ABOUT MAIN LAYOUT
+========================================= */
+
+.about-wrapper section.about.section {
+  width: 100%;
+  max-width: 1500px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 70px 5%;
+
+  display: grid !important;
+
+  grid-template-columns:
+    minmax(0, 1.3fr)
+    minmax(0, 1fr)
+    minmax(0, 0.85fr);
+
+  grid-template-areas: "photo content quote";
+
+  gap: 40px;
+  align-items: center;
+
+  background: #fbfaf6;
+}
+
+/* =========================================
+   CLINIC IMAGE
+========================================= */
+
+.about-wrapper .about-photo {
+  grid-area: photo;
+
+  width: 100%;
+  min-width: 0;
+  height: 500px;
+
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.about-wrapper .about-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.5s ease;
+}
+
+.about-wrapper .about-photo:hover img {
+  transform: scale(1.04);
+}
+
+/* =========================================
+   ABOUT CONTENT
+========================================= */
+
+.about-wrapper .about-copy {
+  grid-area: content;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.about-wrapper .about-copy .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+
+  color: #18583e;
+  margin-bottom: 20px;
+}
+
+.about-wrapper .about-copy .eyebrow i {
+  display: inline-block;
+  width: 40px;
+  height: 1px;
+  flex-shrink: 0;
+  background: #9aaa9c;
+}
+
+.about-wrapper .about-copy h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 3vw, 48px);
+  font-weight: 600;
+  line-height: 1.15;
+
+  color: #183d2d;
+
+  margin: 0 0 20px;
+  letter-spacing: -0.035em;
+}
+
+.about-wrapper .about-copy > p {
+  font-size: 14px;
+  line-height: 1.85;
+  color: #59645d;
+
+  margin: 0 0 22px;
+}
+
+.about-wrapper .about-copy ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 28px;
+}
+
+.about-wrapper .about-copy li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  font-size: 13px;
+  line-height: 1.5;
+  color: #253c30;
+}
+
+.about-wrapper .about-copy li svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  color: #347b59;
+}
+
+.about-wrapper .about-copy .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 25px;
+
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* =========================================
+   QUOTE PANEL
+========================================= */
+
+.about-wrapper .quote-panel {
+  grid-area: quote;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 320px;
+
+  padding: 30px 25px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: #eef4e9;
+  border-radius: 20px;
+
+  text-align: center;
+  color: #244d36;
+}
+
+.about-wrapper .quote-panel > svg {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  color: #57916a;
+}
+
+.about-wrapper .quote-panel p {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(17px, 1.5vw, 22px);
+  font-style: italic;
+  line-height: 1.55;
+
+  margin: 20px 0;
+  overflow-wrap: break-word;
+}
+
+.about-wrapper .quote-panel span {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+}
+
+/* =========================================
+   WHY CHOOSE AUREVIAA
+========================================= */
+
+.about-wrapper .why {
+  width: 100%;
+  max-width: 100%;
+
+  min-height: 280px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+
+  align-items: center;
+  gap: 40px;
+
+  padding: 45px 5%;
+
+  background: #edf3e9;
+}
+
+.about-wrapper .why-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.about-wrapper .why-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 600;
+
+  color: #173d2c;
+  text-align: center;
+
+  margin: 0 0 30px;
+}
+
+.about-wrapper .reason-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.about-wrapper .reason {
+  text-align: center;
+
+  border-right: 1px solid #b9c9bb;
+  padding: 8px 12px;
+}
+
+.about-wrapper .reason:last-child {
+  border-right: none;
+}
+
+.about-wrapper .reason > span {
+  color: #286447;
+}
+
+.about-wrapper .reason svg {
+  width: 28px;
+  height: 28px;
+}
+
+.about-wrapper .reason p {
+  font-size: 13px;
+  line-height: 1.6;
+
+  color: #263c30;
+  margin: 10px 0 0;
+}
+
+/* =========================================
+   WHY CHOOSE IMAGE
+========================================= */
+
+.about-wrapper .clinic-photo {
+  width: 100%;
+  height: 280px;
+
+  min-width: 0;
+  overflow: hidden;
+
+  border-radius: 120px 0 0 120px;
+}
+
+.about-wrapper .clinic-photo img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.about-wrapper .clinic-photo:hover img {
+  transform: scale(1.04);
+}
+
+/* =========================================
+   MEDIUM DESKTOP / LAPTOP
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .about-wrapper section.about.section {
+    grid-template-columns:
+      minmax(0, 1.1fr)
+      minmax(0, 1fr);
+
+    grid-template-areas:
+      "photo content"
+      "quote quote";
+
+    gap: 30px;
+    padding: 50px 5%;
+  }
+
+  .about-wrapper .about-photo {
+    height: 430px;
+  }
+
+  .about-wrapper .quote-panel {
+    min-height: 200px;
+  }
+
+  .about-wrapper .why {
+    grid-template-columns: 1fr;
+  }
+
+  .about-wrapper .clinic-photo {
+    height: 280px;
+    border-radius: 20px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+  .about-wrapper section.about.section {
+    grid-template-columns: minmax(0, 1fr);
+
+    grid-template-areas:
+      "photo"
+      "content"
+      "quote";
+
+    gap: 30px;
+    padding: 40px 5%;
+  }
+
+  .about-wrapper .about-photo {
+    height: 400px;
+  }
+
+  .about-wrapper .about-copy h2 {
+    font-size: 36px;
+  }
+
+  .about-wrapper .quote-panel {
+    min-height: 220px;
+  }
+
+  .about-wrapper .why {
+    padding: 40px 5%;
+    gap: 30px;
+  }
+
+  .about-wrapper .why-content h2 {
+    font-size: 27px;
+  }
+
+  .about-wrapper .reason-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 25px;
+  }
+
+  .about-wrapper .reason:nth-child(2) {
+    border-right: none;
+  }
+
+  .about-wrapper .clinic-photo {
+    height: 250px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .about-wrapper section.about.section {
+    padding: 30px 20px;
+    gap: 25px;
+  }
+
+  .about-wrapper .about-photo {
+    height: 320px;
+    border-radius: 15px;
+  }
+
+  .about-wrapper .about-copy .eyebrow {
+    font-size: 10px;
+  }
+
+  .about-wrapper .about-copy h2 {
+    font-size: 34px;
+  }
+
+  .about-wrapper .about-copy > p {
+    font-size: 13px;
+  }
+
+  .about-wrapper .about-copy li {
+    font-size: 12px;
+  }
+
+  .about-wrapper .quote-panel {
+    min-height: 210px;
+    padding: 25px 20px;
+  }
+
+  .about-wrapper .quote-panel p {
+    font-size: 19px;
+  }
+
+  .about-wrapper .why {
+    padding: 35px 20px;
+  }
+
+  .about-wrapper .why-content h2 {
+    font-size: 24px;
+  }
+
+  .about-wrapper .reason {
+    padding: 8px;
+  }
+
+  .about-wrapper .reason p {
+    font-size: 12px;
+  }
+
+  .about-wrapper .clinic-photo {
+    height: 220px;
+    border-radius: 18px;
+  }
+}
+
+
+
+@media (max-width: 360px) {
+
+  .about-wrapper .about-photo {
+    height: 270px;
+  }
+
+  .about-wrapper .about-copy h2 {
+    font-size: 30px;
+  }
+
+  .about-wrapper .reason p {
+    font-size: 11px;
+  }
+}

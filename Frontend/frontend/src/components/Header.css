@@ -1,0 +1,158 @@
+
+/* HEADER */
+.main-header {
+  width: 100%;
+  height: 88px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #FBFAF6;
+  border-bottom: 1px solid #e8e8df;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+/* LOGO CONTAINER - CIRCLE */
+.brand-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+/* ACTUAL LOGO IMAGE */
+.main-header .brand-logo .header-logo {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  transform: scale(1.12);
+}
+
+/* NAVIGATION */
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(16px, 2.2vw, 32px);
+  flex: 1;
+  min-width: 0;
+}
+
+.navigation > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: #26372D;
+  transition: 0.3s;
+}
+
+.navigation > a:hover,
+.navigation > a.active {
+  color: #18583E;
+}
+
+.navigation > a.active {
+  border-bottom: 2px solid #18583E;
+  padding-bottom: 8px;
+}
+
+/* APPOINTMENT BUTTON */
+.navigation .appointment-btn {
+  padding: 14px 20px;
+  border-radius: 40px;
+  background: #18583E;
+  color: white;
+  font-weight: 600;
+  gap: 9px;
+  box-shadow: 0 5px 15px #18583E20;
+}
+
+.appointment-btn:hover {
+  background: #103B2B;
+}
+
+/* MOBILE TOGGLE */
+.mobile-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #18583E;
+  cursor: pointer;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .main-header {
+    padding: 0 3%;
+    gap: 12px;
+  }
+
+  .navigation {
+    gap: 12px;
+  }
+
+  .navigation > a {
+    font-size: 11px;
+  }
+
+  .navigation .appointment-btn {
+    padding: 12px;
+  }
+}
+
+/* MOBILE MENU */
+@media (max-width: 768px) {
+  .main-header {
+    height: 76px;
+    padding: 0 5%;
+  }
+
+  .brand-logo {
+    width: 68px;
+    height: 68px;
+  }
+
+  .main-header .brand-logo .header-logo {
+    max-width: none !important;
+    max-height: none !important;
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #FBFAF6;
+    padding: 25px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    box-shadow: 0 10px 20px #00000010;
+  }
+
+  .navigation.open {
+    display: flex;
+  }
+}

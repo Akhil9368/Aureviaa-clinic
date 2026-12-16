@@ -1,0 +1,283 @@
+
+/* ================================
+   PATIENT FEEDBACK SECTION
+================================ */
+
+.patient-feedback {
+  width: 100%;
+  padding: 90px 6%;
+  background: #fbfaf6;
+  overflow: hidden;
+}
+
+.feedback-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+
+.feedback-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.feedback-subtitle {
+  display: inline-block;
+  color: #b28b4c;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.feedback-heading h2 {
+  font-family: "Playfair Display", serif;
+  color: #18583e;
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 15px;
+}
+
+.feedback-heading p {
+  color: #737b73;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ================================
+   SLIDER
+================================ */
+
+.feedback-slider {
+  position: relative;
+  width: 100%;
+}
+
+.feedback-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.feedback-track {
+  display: flex;
+  transition: transform 0.55s ease-in-out;
+  will-change: transform;
+}
+
+.feedback-slide {
+  flex: 0 0 calc(100% / var(--visible-cards, 3));
+  min-width: 0;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+/* ================================
+   TESTIMONIAL CARD
+================================ */
+
+.feedback-card {
+  height: 100%;
+  min-height: 280px;
+  padding: 30px 27px;
+  background: #ffffff;
+  border: 1px solid #eee9df;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(24, 88, 62, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.feedback-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(24, 88, 62, 0.12);
+  border-color: #d9c49d;
+}
+
+/* Stars */
+
+.feedback-stars {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 20px;
+  color: #c49a54;
+  font-size: 18px;
+}
+
+/* Review Text */
+
+.feedback-review {
+  color: #555f57;
+  font-size: 14px;
+  line-height: 1.85;
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+/* Patient Details */
+
+.feedback-patient {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-top: 1px solid #eeeae2;
+  padding-top: 18px;
+}
+
+.feedback-avatar {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  border-radius: 50%;
+  background: #e8f0e9;
+  color: #18583e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.feedback-patient-info h4 {
+  color: #18583e;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.feedback-patient-info span {
+  color: #969b94;
+  font-size: 12px;
+}
+
+/* ================================
+   SLIDER ARROWS
+================================ */
+
+.feedback-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.feedback-arrow {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #d8dfd8;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #18583e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.feedback-arrow:hover {
+  background: #18583e;
+  color: #ffffff;
+  border-color: #18583e;
+}
+
+.feedback-arrow:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ================================
+   PAGINATION DOTS
+================================ */
+
+.feedback-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.feedback-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: #cbd5cc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.feedback-dot.active {
+  width: 25px;
+  background: #18583e;
+}
+
+/* ================================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 950px) {
+  .patient-feedback {
+    padding: 75px 5%;
+  }
+
+  .feedback-heading h2 {
+    font-size: 36px;
+  }
+
+  .feedback-card {
+    padding: 25px 22px;
+    min-height: 290px;
+  }
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 600px) {
+  .patient-feedback {
+    padding: 60px 4%;
+  }
+
+  .feedback-heading {
+    margin-bottom: 30px;
+  }
+
+  .feedback-heading h2 {
+    font-size: 30px;
+  }
+
+  .feedback-heading p {
+    font-size: 14px;
+  }
+
+  .feedback-slide {
+    padding: 8px;
+  }
+
+  .feedback-card {
+    min-height: 270px;
+    padding: 25px 22px;
+  }
+
+  .feedback-review {
+    font-size: 13px;
+  }
+
+  .feedback-controls {
+    margin-top: 22px;
+  }
+
+  .feedback-arrow {
+    width: 40px;
+    height: 40px;
+  }
+}
