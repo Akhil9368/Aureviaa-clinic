@@ -11,7 +11,7 @@ import {
 
 import "./About.css";
 
-import clinic from "../assets/clinic.png";
+import clinic from "../assets/Clinic.png";
 
 
 const reasons = [

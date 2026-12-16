@@ -20,9 +20,9 @@ import Location from "./components/Location";
 import AppointmentModal from "./components/AppointmentModal";
 // Images
 import hairImage from "./assets/hairgfc.png";
-import kidneyImage from "./assets/kidney.png";
+import kidneyImage from "./assets/Kidney.png";
 import WomenImage from "./assets/women.png";
-import HoempathImage from "./assets/homeopathy.png";
+import HoempathImage from "./assets/Homeopathy.png";
 
 // Google Apps Script Web App URL
 const SCRIPT_URL =
